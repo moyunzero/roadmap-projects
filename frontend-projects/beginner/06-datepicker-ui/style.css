@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    padding: 1.5rem 1rem 3rem;
+    min-height: 100vh;
+    height: auto;
+}
+
+.datepicker {
+    position: relative;   /* 月历相对它定位 */
+    width: min(100%, 20rem);
+    margin-top: 1.5rem;
+  }
+  
+  .datepicker-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border: 1px solid #111;
+    border-radius: 0.35rem;
+    background: #fff;
+    padding-right: 0.5rem;
+  }
+  
+  #datepicker {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 0.75rem 0.85rem;
+    font-size: 1rem;
+  }
+  
+  #datepicker:focus-visible {
+    outline: none;
+  }
+  
+  .datepicker-toggle {
+    border: none;
+    background: transparent;
+    padding: 0.25rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+  }
+  
+  .datepicker-toggle:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+  }
+  
+  .calendar-container {
+    position: absolute;
+    top: calc(100% + 0.5rem); /* 输入框正下方，留一点缝 */
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #111;
+    border-radius: 0.35rem;
+    padding: 0.75rem;
+    z-index: 1;
+  }
+
+  .calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+  }
+  
+  #prev-month,
+  #next-month {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0.25rem;
+  }
+  
+  #prev-month:focus-visible,
+  #next-month:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+  }
+  
+  .calendar-weekdays,
+  .calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* 固定 7 列 */
+    text-align: center;
+    gap: 0.25rem 0;
+  }
+  
+  .calendar-weekdays {
+    margin-bottom: 0.5rem;
+    font-size: 0.85rem;
+    color: #6b7280;
+  }
+  
+  .calendar-days span {
+    padding: 0.45rem 0;
+    border-radius: 0.25rem;
+  }
+  
+  .calendar-days .is-empty {
+    visibility: hidden; /* 占格但不显示字 */
+  }
+
+  
+  .datepicker-container:focus-within {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+  }
+  
+  #current-month {
+    font-weight: 600;
+  }
+  
+  .calendar-days span:not(.is-empty):hover {
+    background: #e5e7eb;
+  }
+  
+  .calendar-days .is-selected {
+    background: #111;
+    color: #fff;
+  }
+  
+  .calendar-days .is-selected:hover {
+    background: #111;
+  }

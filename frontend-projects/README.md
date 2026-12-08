@@ -13,7 +13,7 @@
 - [x] **03** [Personal Portfolio](beginner/03-portfolio-website/) · `CSS`
 - [x] **04** [Changelog Component](beginner/04-changelog-component/) · `CSS`
 - [x] **05** [Testimonial Cards](beginner/05-testimonial-cards/) · `CSS`
-- [ ] **06** [Datepicker UI](beginner/06-datepicker-ui/) · `CSS`
+- [x] **06** [Datepicker UI](beginner/06-datepicker-ui/) · `CSS`
 - [ ] **07** [Accessible Form UI](beginner/07-accessible-form-ui/) · `Accessibility`
 - [ ] **08** [Image Grid Layout](beginner/08-image-grid/) · `CSS`
 - [ ] **09** [Tooltip UI](beginner/09-tooltip-ui/) · `CSS`
