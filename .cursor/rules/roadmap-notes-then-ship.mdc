@@ -1,0 +1,27 @@
+---
+description: roadmap 项目写完 NOTES 并勾验收后自动 commit + push
+alwaysApply: true
+---
+
+# roadmap 作品集 · NOTES 完成后自动提交推送
+
+当用户完成某个 roadmap 练习项目、且你已经（或刚被要求）**写好该项目的 `NOTES.md` 并勾完 README 验收**时：
+
+## 默认动作（不必再问「要不要 commit」）
+
+1. 同步进度表（若尚未改）：
+   - 根目录 `README.md`：项目表加一行 + 「完成」数 +1
+   - `frontend-projects/README.md`（或对应 track）：该项 `[ ]` → `[x]`
+2. `git add` 该项目目录 + 上述进度文件
+3. 按仓库既有风格提交，例如：`finish 10-simple-tabs`
+4. `git push` 到当前分支远程
+
+## 例外（不要擅自 push）
+
+- 用户明确说「先别提交 / 别 push / 只写 NOTES」
+- `git status` 里混有**无关**大改或密钥文件——先说明，只暂存本项目相关文件
+- 推送失败：报告错误，不要强行改 remote 或 `--force`
+
+## 和「仅当用户要求才 commit」的关系
+
+用户已用本规则授权：**在「NOTES + 勾验收」这一交付节点**视为已要求 commit 且 push。其它日常改动仍须用户明确说 commit/push 再做。

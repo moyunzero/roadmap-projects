@@ -63,9 +63,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 07 · Accessible Form UI | [beginner/07-accessible-form-ui](frontend-projects/beginner/07-accessible-form-ui/) | <https://roadmap.sh/projects/accessible-form-ui> |
 | 08 · Image Grid Layout | [beginner/08-image-grid](frontend-projects/beginner/08-image-grid/) | <https://roadmap.sh/projects/image-grid> |
 | 09 · Tooltip UI | [beginner/09-tooltip-ui](frontend-projects/beginner/09-tooltip-ui/) | <https://roadmap.sh/projects/tooltip-ui> |
+| 10 · Tabs | [beginner/10-simple-tabs](frontend-projects/beginner/10-simple-tabs/) | <https://roadmap.sh/projects/simple-tabs> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 9 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 10 | 🚀 进行中 |

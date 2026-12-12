@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #111;
+    background-color: #e8e8e8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem 1rem;
+  }
+  
+  .container {
+    width: min(720px, 100%);
+    padding: 1.75rem 1.5rem 2rem;
+    background: #fff;
+    border: 1px solid #111;
+    border-radius: 1rem;
+  }
+  
+  .tabs-nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  
+  .tabs-nav-link {
+    border: none;
+    background: none;
+    padding: 0.35rem 0.15rem;
+    font: inherit;
+    font-weight: 600;
+    color: #999;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+  }
+  
+  .tabs-nav-link:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 3px;
+  }
+  
+  /* 当前 Tab：黑字 + 粗下划线 */
+  .tabs-nav-link.active {
+    color: #111;
+    border-bottom-color: #111;
+  }
+  
+  .tabs-hint {
+    margin-bottom: 1rem;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  
+  /* 关键：默认藏起来 */
+  .tabs-content-item {
+    display: none;
+    min-height: 12rem;
+    padding: 2rem 1.25rem;
+    background: #111;
+    color: #fff;
+    border-radius: 0.75rem;
+    text-align: center;
+  }
+  
+  /* 只有带 active 的那一块显示 */
+  .tabs-content-item.active {
+    display: grid;
+    place-items: center;
+  }

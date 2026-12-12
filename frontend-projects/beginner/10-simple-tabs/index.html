@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Tabs</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- defer：等 HTML 解析完再跑，避免找不着元素 -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <div class="tabs">
+          <div class="tabs-nav">
+            <ul class="tabs-nav-list" role="tablist" aria-label="Demo tabs">
+              <li class="tabs-nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="tabs-nav-link active"
+                  role="tab"
+                  id="tab-home"
+                  data-tab="home"
+                  aria-controls="panel-home"
+                  aria-selected="true"
+                  tabindex="0"
+                >
+                  Home
+                </button>
+              </li>
+              <li class="tabs-nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="tabs-nav-link"
+                  role="tab"
+                  id="tab-about"
+                  data-tab="about"
+                  aria-controls="panel-about"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  About
+                </button>
+              </li>
+              <li class="tabs-nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="tabs-nav-link"
+                  role="tab"
+                  id="tab-contact"
+                  data-tab="contact"
+                  aria-controls="panel-contact"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Contact
+                </button>
+              </li>
+              <li class="tabs-nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="tabs-nav-link"
+                  role="tab"
+                  id="tab-services"
+                  data-tab="services"
+                  aria-controls="panel-services"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Services
+                </button>
+              </li>
+            </ul>
+          </div>
+      
+          <div class="tabs-content">
+            <p class="tabs-hint">
+              Clicking each tab should hide the content of the other tab and show
+              the content of the clicked tab. By default, the first tab is enabled.
+              Use Left / Right arrow keys when a tab is focused.
+            </p>
+      
+            <div
+              class="tabs-content-item active"
+              role="tabpanel"
+              id="panel-home"
+              data-tab="home"
+              aria-labelledby="tab-home"
+            >
+              <p>Home content to be displayed here.</p>
+            </div>
+            <div
+              class="tabs-content-item"
+              role="tabpanel"
+              id="panel-about"
+              data-tab="about"
+              aria-labelledby="tab-about"
+              hidden
+            >
+              <p>About content to be displayed here.</p>
+            </div>
+            <div
+              class="tabs-content-item"
+              role="tabpanel"
+              id="panel-contact"
+              data-tab="contact"
+              aria-labelledby="tab-contact"
+              hidden
+            >
+              <p>Contact content to be displayed here.</p>
+            </div>
+            <div
+              class="tabs-content-item"
+              role="tabpanel"
+              id="panel-services"
+              data-tab="services"
+              aria-labelledby="tab-services"
+              hidden
+            >
+              <p>Services content to be displayed here.</p>
+            </div>
+          </div>
+        </div>
+      </main>
+</body>
+</html>
