@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8e8e8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  padding: 3rem 2.5rem;
+  background: #f5f5f5;
+  border: 1px solid #111;
+  border-radius: 1rem;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.dot {
+  color: #999;
+  user-select: none;
+}
+
+.navigation-item {
+  position: relative; /* 气泡绝对定位的锚点 */
+}
+
+.navigation-item a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.25rem 0.15rem;
+}
+
+.navigation-item a:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 3px;
+}
+
+/* 气泡本体：默认藏在条目上方 */
+.tooltip {
+  position: absolute;
+  bottom: 100%; /* 贴在锚点顶边之上 = 在上方 */
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 0.65rem; /* 和文字之间留缝，给尖角腾位 */
+
+  padding: 0.55rem 0.85rem;
+  background: #111;
+  color: #fff;
+  border-radius: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap; /* 先单行；太长可改成 max-width + 换行 */
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%) translateY(6px); /* 略偏下，出现时上浮 */
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    visibility 0.2s;
+  pointer-events: none;
+}
+
+.navigation-item:hover .tooltip,
+.navigation-item:focus-within .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* 尖角：画在气泡底边中间，尖朝下指向导航文字 */
+.tooltip::after {
+    content: "";
+    position: absolute;
+    top: 100%;                 /* 贴在气泡下沿 */
+    left: 50%;
+    transform: translateX(-50%);
+  
+    /* border 三角：三边透明，顶边有色 → 向下的尖 */
+    border: 7px solid transparent;
+    border-top-color: #111;    /* 和气泡同色 */
+  }

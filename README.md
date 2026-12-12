@@ -62,9 +62,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 06 · Datepicker UI | [beginner/06-datepicker-ui](frontend-projects/beginner/06-datepicker-ui/) | <https://roadmap.sh/projects/datepicker-ui> |
 | 07 · Accessible Form UI | [beginner/07-accessible-form-ui](frontend-projects/beginner/07-accessible-form-ui/) | <https://roadmap.sh/projects/accessible-form-ui> |
 | 08 · Image Grid Layout | [beginner/08-image-grid](frontend-projects/beginner/08-image-grid/) | <https://roadmap.sh/projects/image-grid> |
+| 09 · Tooltip UI | [beginner/09-tooltip-ui](frontend-projects/beginner/09-tooltip-ui/) | <https://roadmap.sh/projects/tooltip-ui> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 8 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 9 | 🚀 进行中 |
