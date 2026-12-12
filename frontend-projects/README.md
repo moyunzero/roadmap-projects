@@ -15,7 +15,7 @@
 - [x] **05** [Testimonial Cards](beginner/05-testimonial-cards/) · `CSS`
 - [x] **06** [Datepicker UI](beginner/06-datepicker-ui/) · `CSS`
 - [x] **07** [Accessible Form UI](beginner/07-accessible-form-ui/) · `Accessibility`
-- [ ] **08** [Image Grid Layout](beginner/08-image-grid/) · `CSS`
+- [x] **08** [Image Grid Layout](beginner/08-image-grid/) · `CSS`
 - [ ] **09** [Tooltip UI](beginner/09-tooltip-ui/) · `CSS`
 - [ ] **10** [Tabs](beginner/10-simple-tabs/) · `JavaScript`
 - [ ] **11** [Cookie Consent](beginner/11-cookie-consent/) · `JavaScript`
