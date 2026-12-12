@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie Consent</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="main">
+    <h1>Welcome to our website</h1>
+    <p>This is a demo page. The cookie notice appears in the corner.</p>
+  </main>
+
+  <div
+    class="dialog"
+    role="dialog"
+    aria-modal="false"
+    aria-labelledby="cookie-title"
+    aria-describedby="cookie-desc"
+  >
+    <div class="dialog-header">
+      <img src="cookie.png" alt="" width="40" height="40">
+      <button type="button" class="dialog-close" aria-label="Close cookie notice">
+        ×
+      </button>
+    </div>
+    <div class="dialog-body">
+      <h2 id="cookie-title" class="dialog-title">Cookie Consent</h2>
+      <p id="cookie-desc">
+        We use cookies to improve your user experience.
+      </p>
+    </div>
+    <div class="dialog-footer">
+      <button type="button" class="dialog-accept">I like Cookies</button>
+    </div>
+  </div>
+</body>
+</html>

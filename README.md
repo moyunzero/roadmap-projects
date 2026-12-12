@@ -64,9 +64,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 08 · Image Grid Layout | [beginner/08-image-grid](frontend-projects/beginner/08-image-grid/) | <https://roadmap.sh/projects/image-grid> |
 | 09 · Tooltip UI | [beginner/09-tooltip-ui](frontend-projects/beginner/09-tooltip-ui/) | <https://roadmap.sh/projects/tooltip-ui> |
 | 10 · Tabs | [beginner/10-simple-tabs](frontend-projects/beginner/10-simple-tabs/) | <https://roadmap.sh/projects/simple-tabs> |
+| 11 · Cookie Consent | [beginner/11-cookie-consent](frontend-projects/beginner/11-cookie-consent/) | <https://roadmap.sh/projects/cookie-consent> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 10 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 11 | 🚀 进行中 |

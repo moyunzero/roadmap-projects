@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: #e8e8e8;
+  min-height: 100vh;
+}
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.dialog {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+
+  width: min(20rem, calc(100% - 2.5rem));
+  padding: 1rem 1.1rem 1.15rem;
+  background: #111;
+  color: #fff;
+  border-radius: 0.85rem;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+}
+
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dialog-header img {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.dialog-close {
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.2rem 0.35rem;
+}
+
+.dialog-close:focus-visible,
+.dialog-accept:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.dialog-title {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.dialog-body p {
+  font-size: 0.95rem;
+  color: #e8e8e8;
+}
+
+.dialog-accept {
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dialog.hidden {
+  display: none;
+}
