@@ -60,9 +60,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 04 · Changelog Component | [beginner/04-changelog-component](frontend-projects/beginner/04-changelog-component/) | <https://roadmap.sh/projects/changelog-component> |
 | 05 · Testimonial Cards | [beginner/05-testimonial-cards](frontend-projects/beginner/05-testimonial-cards/) | <https://roadmap.sh/projects/testimonial-cards> |
 | 06 · Datepicker UI | [beginner/06-datepicker-ui](frontend-projects/beginner/06-datepicker-ui/) | <https://roadmap.sh/projects/datepicker-ui> |
+| 07 · Accessible Form UI | [beginner/07-accessible-form-ui](frontend-projects/beginner/07-accessible-form-ui/) | <https://roadmap.sh/projects/accessible-form-ui> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 6 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 7 | 🚀 进行中 |

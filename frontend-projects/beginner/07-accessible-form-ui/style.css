@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8e8e8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+  }
+  
+  .outer-container > h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  
+  .outer-container {
+    width: min(920px, 100%);
+    margin: 0;
+    border: none;
+    background: transparent;
+  }
+  
+  .form-container {
+    display: flex;
+    gap: 3rem;
+    padding: 2.5rem 2.75rem;
+    background: #fff;
+    border: 1px solid #111;
+    border-radius: 1rem;
+  }
+  
+  .left-container {
+    flex: 1 1 55%;
+    min-width: 0;
+  }
+  
+  .right-container {
+    flex: 1 1 40%;
+    min-width: 0;
+  }
+
+.form-group {
+    margin-bottom: 1rem;
+}
+  
+.form-group label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #111;
+    border-radius: 0.5rem;
+    font: inherit;
+  }
+  
+  .form-group input:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+  }
+  
+  .form-group input[aria-invalid="true"] {
+    border-color: #b91c1c;
+    color: #b91c1c;
+  }
+  
+  .field-error {
+    margin-top: 0.35rem;
+    color: #b91c1c;
+    font-size: 0.9rem;
+  }
+  
+  .password-field {
+    position: relative; /* 给绝对定位的按钮当锚点 */
+  }
+  .password-field input {
+    width: 100%;
+    padding-right: 2.75rem; /* 给眼睛留空，别挡住字 */
+  }
+  
+  .password-toggle {
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+  }
+  .password-toggle img {
+    width: 1.15rem;
+    height: 1.15rem;
+    display: block;
+  }
+  
+  .password-toggle:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+  }
+  
+  .submit-button {
+    margin-top: 0.5rem;
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    background: #111;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .submit-button:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 3px;
+  }
+
+  .right-container {
+    flex: 1 1 40%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* 圆环、标题水平居中 */
+  }
+  
+  .svg-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.75rem;
+  }
+  
+  .progress-ring {
+    /* 正方形盒子 → 再做成圆 */
+    width: 9.5rem;
+    height: 9.5rem;
+    border-radius: 50%;
+  
+    /* 转盘：前 65% 黑，后面浅灰 */
+    /* background: conic-gradient(#111 0% 65%, #e5e5e5 65% 100%);
+     */
+     --progress: 65;
+     background: conic-gradient(
+       #111 0% calc(var(--progress) * 1%),
+       #e5e5e5 calc(var(--progress) * 1%) 100%
+     );
+  
+    /* 相对定位：方便叠白心 + 数字 */
+    position: relative;
+  
+    /* 数字水平垂直居中 */
+    display: grid;
+    place-items: center;
+  }
+  
+  /* 白心：挖出甜甜圈的洞 */
+  .progress-ring::before {
+    content: "";
+    position: absolute;
+    /* 比外圈小一圈，中间就空出来 */
+    inset: 0.85rem; /* 上下左右都缩 0.85rem = 环的粗细 */
+    border-radius: 50%;
+    background: #fff;
+  }
+  
+  .progress-ring-value {
+    position: relative; /* 盖在 ::before 上面 */
+    z-index: 1;
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .link-container {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .completeness-title {
+    margin: 0 0 0.85rem;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  
+  .checklist {
+    list-style: none; /* 去掉默认黑点；mockup 没有圆点 */
+    margin: 0;
+    padding: 1rem 1.15rem;
+    background: #ececec; /* 浅灰底 */
+    border-radius: 0.75rem;
+    text-align: left;
+  }
+  
+  .checklist li {
+    padding: 0.35rem 0;
+    color: #111;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  
+  /* 已完成：划线 + 变淡（两种信号） */
+  .checklist li.is-done {
+    color: #9a9a9a;
+    text-decoration: line-through;
+  }
+
+  /* 窄屏：左右改上下，不用 order，Tab 顺序跟视觉一致 */
+  @media (max-width: 720px) {
+    .form-container {
+      flex-direction: column;
+      gap: 2rem;
+      padding: 1.5rem 1.25rem;
+    }
+
+    .left-container,
+    .right-container {
+      flex: 1 1 auto;
+      width: 100%;
+    }
+  }
