@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restricted Textarea</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+      <h1>Write your Message</h1>
+      <div class="textarea-container">
+        <label class="label" for="message">Your message</label>
+        <textarea
+          class="textarea"
+          id="message"
+          name="message"
+          placeholder="Start typing..."
+          maxlength="250"
+          aria-describedby="count"
+        ></textarea>
+        <p class="count" id="count" aria-live="polite">0 / 250</p>
+      </div>
+    </main>
+  </body>
+</html>

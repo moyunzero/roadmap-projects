@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #e8e8e8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+  
+  .container {
+    width: min(36rem, 100%);
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+  }
+  
+  h1 {
+    margin-bottom: 1rem;
+    font-size: 1.35rem;
+  }
+  
+  .label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+  }
+  
+  .textarea-container {
+    position: relative;
+  }
+  
+  .textarea {
+    display: block;
+    width: 100%;
+    min-height: 10rem;
+    padding: 0.85rem 0.85rem 2rem; /* 底部留空，别挡计数 */
+    border: 2px solid #111;
+    border-radius: 0.65rem;
+    font: inherit;
+    line-height: 1.4;
+    resize: vertical;
+    background: #fff;
+    color: #111;
+  }
+  
+  .textarea:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+  }
+  
+  .count {
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.65rem;
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+    pointer-events: none; /* 点击穿透，方便点到输入框 */
+  }
+  
+  /* 达限：边框、正文、计数都红 */
+  .textarea.is-limit {
+    border-color: #b91c1c;
+    color: #b91c1c;
+  }
+  
+  .textarea.is-limit:focus-visible {
+    outline-color: #b91c1c;
+  }
+  
+  .count.is-limit {
+    color: #b91c1c;
+    font-weight: 600;
+  }

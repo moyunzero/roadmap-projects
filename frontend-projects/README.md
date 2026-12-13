@@ -19,7 +19,7 @@
 - [x] **09** [Tooltip UI](beginner/09-tooltip-ui/) · `CSS`
 - [x] **10** [Tabs](beginner/10-simple-tabs/) · `JavaScript`
 - [x] **11** [Cookie Consent](beginner/11-cookie-consent/) · `JavaScript`
-- [ ] **12** [Restricted Textarea](beginner/12-restricted-textarea/) · `JavaScript`
+- [x] **12** [Restricted Textarea](beginner/12-restricted-textarea/) · `JavaScript`
 - [ ] **13** [Accordion](beginner/13-accordion/) · `JavaScript`
 - [ ] **14** [Age Calculator](beginner/14-age-calculator/) · `Frontend`
 - [ ] **15** [Flash Cards](beginner/15-flash-cards/) · `Frontend`
