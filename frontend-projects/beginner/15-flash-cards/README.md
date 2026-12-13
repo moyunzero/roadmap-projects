@@ -80,7 +80,7 @@ Flash Cards
 
 完整讲解见 [NOTES.md](NOTES.md)。一页纸速查：
 
-- **状态**：`useState` 管 `currentIndex`、`showAnswer`；切卡时 `setShowAnswer(false)`。
+- **状态**：`useState` 管 `currentIndex`、`showAnswer`；切卡时 `setShowAnswer(false)`。第一次用请精读 [NOTES §5](NOTES.md#5-核心usestate-从零讲透)。
 - **数据**：`src/cards.js` 导出 `{ question, answer }[]`。
 - **进度**：`percent = round((index+1)/total*100)`；灰条 `width: percent%`；`%` 与条同行；`max-width: calc(100% - 3.5rem)` 防 100% 叠字。
 - **边界**：首张 Previous / 末张 Next 用 `disabled`。
