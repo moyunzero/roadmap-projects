@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Age Calculator</h1>
+
+      <form class="form" id="age-form" novalidate>
+        <label class="label" for="birth">Enter your birth date:</label>
+
+        <div class="birth-field">
+          <input
+            type="text"
+            id="birth"
+            class="birth-input"
+            name="birth"
+            placeholder="dd/mm/yyyy"
+            readonly
+            aria-describedby="error result"
+          />
+          <img
+            src="/calendar-x.png"
+            alt=""
+            class="calendar-icon"
+            width="20"
+            height="20"
+          />
+        </div>
+
+        <button type="submit" class="submit">Calculate</button>
+
+        <p class="error" id="error" role="alert" aria-live="assertive"></p>
+        <p class="result" id="result" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>

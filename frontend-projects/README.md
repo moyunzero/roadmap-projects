@@ -21,7 +21,7 @@
 - [x] **11** [Cookie Consent](beginner/11-cookie-consent/) · `JavaScript`
 - [x] **12** [Restricted Textarea](beginner/12-restricted-textarea/) · `JavaScript`
 - [x] **13** [Accordion](beginner/13-accordion/) · `JavaScript`
-- [ ] **14** [Age Calculator](beginner/14-age-calculator/) · `Frontend`
+- [x] **14** [Age Calculator](beginner/14-age-calculator/) · `JavaScript` · `npm` / Luxon
 - [ ] **15** [Flash Cards](beginner/15-flash-cards/) · `Frontend`
 - [ ] **16** [Pricing Comparison Table](beginner/16-pricing-comparison-table/) · `HTML`
 - [ ] **17** [Blog Post Page](beginner/17-blog-post-page/) · `HTML`
