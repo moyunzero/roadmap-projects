@@ -1,0 +1,124 @@
+.app {
+  width: min(40rem, 100%);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+/* 进度条：灰条与百分比同一行，百分比紧跟填充末端 */
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #cfcfcf;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.progress-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.progress-fill {
+  height: 0.5rem;
+  background: #b0b0b0;
+  border-radius: 999px;
+  flex-shrink: 0;
+  /* 给「100%」留宽，避免顶到右侧「n of total」 */
+  max-width: calc(100% - 3.5rem);
+}
+
+.progress-percent {
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.progress-count {
+  font-size: 0.9rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* 大卡片 + 底栏一体 */
+.panel {
+  border: 1px solid #cfcfcf;
+  border-radius: 0.85rem;
+  overflow: hidden;
+  background: #fff;
+}
+
+.card {
+  min-height: 14rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.75rem 1.5rem;
+  background: #ececec;
+}
+
+.card-text {
+  margin: 0;
+  text-align: center;
+  line-height: 1.55;
+  max-width: 36rem;
+}
+
+.card-text.is-question {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.card-text.is-answer {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid #d8d8d8;
+  background: #fff;
+}
+
+.controls button {
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.5rem;
+  border: none;
+  background: transparent;
+  color: #111;
+  cursor: pointer;
+}
+
+.controls button:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+.controls button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.controls .toggle {
+  font-weight: 600;
+}
