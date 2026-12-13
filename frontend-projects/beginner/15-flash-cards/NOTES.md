@@ -14,7 +14,7 @@
 2. [成品长什么样](#2-成品长什么样)
 3. [文件从哪开始读](#3-文件从哪开始读)
 4. [是什么：React（先建立感觉）](#4-是什么react先建立感觉)
-5. [核心：useState 从零讲透](#5-核心usestate-从零讲透) ← **本题最重要，第一次用请精读**
+5. [核心：useState（先官方用法，再对照本题）](#5-核心usestate先官方用法再对照本题) ← **第一次用请精读**
 6. [数据：预置 cards 数组](#6-数据预置-cards-数组)
 7. [三块状态怎么联动](#7-三块状态怎么联动)
 8. [进度条：百分比跟着灰条走](#8-进度条百分比跟着灰条走)
@@ -149,218 +149,254 @@ npm run dev
 
 ---
 
-## 5. 核心：`useState` 从零讲透
+## 5. 核心：`useState`（先官方用法，再对照本题）
 
-> 这是本题（也是你作品集里）**第一次**正经用的 React Hook。看不懂后面进度条都没关系，**先把这一节啃透**。
+> 结构刻意对齐官方文档 [react.dev → useState](https://react.dev/reference/react/useState)：  
+> **概述 → Reference（签名 / 参数 / 返回值 / 注意）→ Usage（怎么用）→ 本题对照**。  
+> 先当「说明书」读懂 API，再看 Flash Cards 里怎么落地。
 
-### 5.1 它解决什么问题？
+---
 
-卡片应用里有两样东西会变：
+### 5.1 概述（官方在说什么）
 
-1. **现在是第几张**（0、1、2…）  
-2. **现在看的是问题还是答案**（关 / 开）  
+`useState` 是一个 **React Hook**（钩子：挂在组件上的专用函数）。
 
-你希望：一点 Next，数字变了，**进度条、卡片文字、按钮是否禁用**一起变。  
-若用普通变量：
+**作用（人话）**：让组件「记住」一份数据；这份数据变了，React 会 **重新渲染** 组件（再跑一遍你的函数，按新数据画界面）。
+
+**为何需要它**：普通变量 `let x = 0; x = 1` 改了，React **不知道**，屏幕不会更新。`useState` 把值交给 React 保管，你用它返回的 **set 函数** 去改，React 才会更新界面。
 
 ```js
-let currentIndex = 0;
-currentIndex = 1; // 数字变了，但页面不会自动更新！
-```
-
-浏览器不知道你改了变量，也就不会重画。  
-**`useState` 就是：让 React 盯着这个值；你一改，它就重画。**
-
-### 5.2 怎么「请」进来？
-
-文件最上面（[App.jsx](src/App.jsx) 第 1 行）：
-
-```jsx
 import { useState } from "react";
 ```
 
-人话：从 `react` 这个包里，拿出名叫 `useState` 的工具。  
-不 import 就用不了（会报 `useState is not defined`）。
+---
 
-### 5.3 标准写法长什么样？
+### 5.2 Reference · 调用签名
 
-本项目第一行状态：
+官方写法：
 
-```jsx
-const [currentIndex, setCurrentIndex] = useState(0);
+```js
+const [state, setState] = useState(initialState);
 ```
 
-拆成三截看：
+习惯命名：
+
+```js
+const [something, setSomething] = useState(initialValue);
+```
+
+左边是 **数组解构**：`useState(...)` 固定返回一个 **恰好两个元素的数组**，你给这两个元素起名。
 
 ```text
-const [ 读出来的值 , 用来改的函数 ] = useState( 初始值 );
-      └─currentIndex─┘ └setCurrentIndex┘          └─ 0 ─┘
+useState(initialState)
+        │
+        ▼
+   [ 当前值 , 更新函数 ]
+        │         │
+     用来读     用来改（并触发重渲染）
 ```
 
-| 部分 | 本题例子 | 你要记住的 |
+---
+
+### 5.3 Reference · 参数 `initialState`
+
+| | 官方含义 | 零基础说法 |
 | --- | --- | --- |
-| `useState(0)` | 括号里的 `0` | **第一次**打开页面时，盒子里是几 |
-| 左边第一个 | `currentIndex` | **读**：现在是多少（用在 JSX、if、计算里） |
-| 左边第二个 | `setCurrentIndex` | **写**：想改的时候只能喊它，例如 `setCurrentIndex(2)` |
-| `[ a, b ] = ...` | 数组解构 | `useState` 固定返回「两个元素的数组」，你给它们起名 |
+| **是什么** | 你希望 state **一开始**是什么 | 第一次渲染时盒子里的默认值 |
+| **类型** | 任意类型：数字、字符串、布尔、对象、数组… | 本题用了 `0`（数字）和 `false`（布尔） |
+| **注意** | **只有首次渲染**会用这个初始值；之后再渲染会忽略它 | 刷新页面才会重新用初始值；点按钮改 state 不会回到初始值，除非你 `set` 回去 |
 
-名字是你取的，习惯叫：
+也可以传入「初始化函数」（高级，本题没用）：若传入函数，React 会调用它，用返回值当初始 state。初学先记「传一个具体值」即可。
 
-- 值：`xxx`  
-- 设置函数：`setXxx`（set + 首字母大写）
+---
 
-### 5.4 第二个状态：开关
+### 5.4 Reference · 返回值
 
-```jsx
-const [showAnswer, setShowAnswer] = useState(false);
+`useState` 返回数组，两项：
+
+1. **当前 state**  
+   - 第一次渲染时，等于你传入的 `initialState`。  
+   - 之后等于你最近一次 `set` 进去的值。  
+2. **set 函数**（如 `setState`）  
+   - 用来把 state 改成新值，并 **触发一次重新渲染**。  
+   - set 函数本身 **没有有用的返回值**（不要 `const x = setState(...)` 指望拿到什么）。
+
+---
+
+### 5.5 Reference · set 函数怎么调用
+
+#### 方式 A：直接传入下一个值（本题主要用这个）
+
+```js
+setState(nextState);
 ```
 
-| | 含义（本题） |
-| --- | --- |
-| 初始 `false` | 一进来先看 **问题** |
-| `showAnswer === true` | 正在看 **答案** |
-| `setShowAnswer(true)` | 变成看答案 |
-| `setShowAnswer(false)` | 变回看问题 |
-| `setShowAnswer(!showAnswer)` | 在 true/false 之间翻转（Show/Hide 按钮用这个） |
+`nextState`：你希望 state **变成**的那个值。
 
-两个 `useState` **互不干扰**：改 index 不会自动改 showAnswer，所以切卡时要 **自己**再 `setShowAnswer(false)`（见 §7）。
-
-### 5.5 什么时候会「重新渲染」？
-
-```text
-用户点击 Next
-    → 运行 goNext()
-    → 调用 setCurrentIndex(currentIndex + 1)
-    → React：噢，state 变了
-    → 再执行一遍 function App()
-    → 用新的 currentIndex 算出新的 card、percent
-    → 按 return 里的 JSX 更新屏幕
+```js
+setCount(5);
+setOpen(true);
+setIndex(index + 1);
 ```
 
-所以：**读 state → 写在 return 的 JSX 里**；**改 state → 只在事件函数里用 setXxx**。
+#### 方式 B：传入「更新函数」（官方也常用，本题可先知道）
 
-### 5.6 正确用法 vs 错误用法
-
-#### ✅ 正确：用 set 函数改
-
-```jsx
-setCurrentIndex(currentIndex + 1);
-setShowAnswer(false);
-setShowAnswer(!showAnswer);
+```js
+setState((previousState) => nextState);
 ```
 
-#### ❌ 错误：像普通变量那样赋值
+当你要根据 **旧值** 算新值，且担心连续多次更新时，用这个更稳。初学可先会方式 A。
+
+#### 官方 Caveats（注意）你必须知道的几条
+
+1. **只能在组件顶层调用 Hook**  
+   不要写在 `if` / `for` / 普通嵌套函数里。要条件逻辑，把条件写在 set 的**外面**或**事件函数里**，而不是包住 `useState` 本身。  
+2. **set 更新的是「下一次渲染」的值**  
+   调用 `setState(1)` 之后，**同一函数里马上读 `state`，往往还是旧值**。屏幕上的新值出现在下一次渲染。  
+3. **不要用赋值代替 set**  
+   `state = 1` 无效；必须 `setState(1)`。  
+4. **React 可能批量更新**  
+   同一个事件处理函数里连续多次 `set`，通常合并成一次重渲染（性能优化）。  
+5. **新值和旧值相同（`Object.is`）时，可能跳过重渲染**  
+   例如已经是 `false` 再 `setFalse(false)`，界面可能不动。
+
+---
+
+### 5.6 Usage · 最小完整例子（与项目无关，先建立肌肉记忆）
 
 ```jsx
-currentIndex = currentIndex + 1; // 没用！React 不会因此更新界面
-showAnswer = true;               // 同样没用
+import { useState } from "react";
+
+function Counter() {
+  // 1. 声明：初始为 0
+  const [count, setCount] = useState(0);
+
+  // 2. 事件里更新
+  function handleClick() {
+    setCount(count + 1);
+  }
+
+  // 3. 渲染时读取
+  return (
+    <button type="button" onClick={handleClick}>
+      Clicked {count} times
+    </button>
+  );
+}
 ```
 
-#### ❌ 错误：在组件「顶层」随便 set（一加载就调）
+三步口诀（和官方 Usage 一致）：
+
+1. **声明** `useState`  
+2. **事件里** `set…`  
+3. **JSX 里**读 state 显示出来  
+
+`onClick={handleClick}` 传的是函数本身；**不要**写成 `onClick={handleClick()}`（那会在渲染时立刻执行）。
+
+---
+
+### 5.7 Usage · 在 JSX 里读取 state
+
+JSX 中用 `{表达式}` 插入 JS 值：
 
 ```jsx
+<p>{count}</p>
+<p>{count === 0 ? "还没点" : "已经点过了"}</p>
+<button disabled={count >= 10}>再点</button>
+```
+
+---
+
+### 5.8 本题对照：Flash Cards 里怎么用
+
+> 上面是通用说明书；下面全部对应 [src/App.jsx](src/App.jsx)。
+
+#### （1）声明两个 state
+
+```jsx
+import { useState } from "react";
+
 function App() {
-  const [n, setN] = useState(0);
-  setN(n + 1); // 危险：每次渲染都 set → 可能死循环狂刷
-  return <p>{n}</p>;
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [showAnswer, setShowAnswer] = useState(false);
+  // ...
 }
 ```
 
-**建议**：`setXxx` 放在 **点击 / 提交** 等事件函数里（本题的 `goNext`、`toggleAnswer`），不要写在 `return` 外面裸奔。
+对照官方签名 `const [state, setState] = useState(initialState)`：
 
-#### ❌ 错误：把 Hooks 写进 if 里
+| 官方概念 | 本题第 1 个 | 本题第 2 个 |
+| --- | --- | --- |
+| `initialState` | `0`（从第一张开始） | `false`（先显示问题） |
+| 当前 state | `currentIndex` | `showAnswer` |
+| set 函数 | `setCurrentIndex` | `setShowAnswer` |
+
+为什么要 **两个** `useState`？  
+因为「第几张」和「是否看答案」是两件独立的事。官方也常见「一个组件多个 state」。  
+`percent` **没有**再用 `useState`：它每次渲染用 `currentIndex` **算出来**即可（能推导的就不必再存一份）。
+
+```js
+const percent = Math.round(((currentIndex + 1) / total) * 100);
+```
+
+#### （2）在事件里调用 set（方式 A：直接传下一个值）
 
 ```jsx
-if (something) {
-  const [x, setX] = useState(0); // 禁止！Hook 必须在组件顶层按固定顺序调用
+function goNext() {
+  if (currentIndex === total - 1) return;
+  setCurrentIndex(currentIndex + 1); // 下一张
+  setShowAnswer(false);              // 同时把「是否看答案」重置
+}
+
+function toggleAnswer() {
+  setShowAnswer(!showAnswer); // true↔false
 }
 ```
 
-本题两个 `useState` 都写在 `function App()` **一进来就执行的位置**，不要包在 if 里。
+对应官方：`setState(nextState)`。  
+切卡时要 **两个 set 都调用**：只改 index、不改 `showAnswer`，就会带着上一题的「答案面」跑到下一题（见 §10 坑）。
 
-### 5.7 在 JSX 里「读」state：花括号 `{ }`
-
-### 是什么：`{ }`
-
-JSX 标签里，想插入 JS 的值或算式，用一对花括号。
+#### （3）在 JSX 里读 state
 
 ```jsx
-<span>{percent}%</span>
 <span>{currentIndex + 1} of {total}</span>
-```
+<span>{percent}%</span>
 
-屏幕上会变成类似 `20%`、`1 of 5`。
+<p>{showAnswer ? card.answer : card.question}</p>
 
-三元运算（二选一）也是常用读法：
+<button onClick={toggleAnswer}>
+  {showAnswer ? "Hide Answer" : "Show Answer"}
+</button>
 
-```jsx
-{showAnswer ? card.answer : card.question}
-```
-
-人话：
-
-```text
-showAnswer 是 true 吗？
-  是 → 显示 card.answer
-  否 → 显示 card.question
-```
-
-按钮文字：
-
-```jsx
-{showAnswer ? "Hide Answer" : "Show Answer"}
-```
-
-`disabled` 也可以读 state：
-
-```jsx
-disabled={currentIndex === 0}
-```
-
-第一张时 `currentIndex` 为 `0` → `disabled={true}` → Previous 点不了。
-
-### 5.8 点击时「写」state：`onClick`
-
-```jsx
-<button type="button" onClick={goNext}>
-  Next &gt;
+<button disabled={currentIndex === 0} onClick={goPrev}>
+  &lt; Previous
 </button>
 ```
 
-| 写法 | 意思 |
+| 读到的 state | 屏幕上干什么 |
 | --- | --- |
-| `onClick={goNext}` | 点击时调用 `goNext` 函数（**不要**写成 `onClick={goNext()}`，那样会立刻执行） |
-| `onClick={toggleAnswer}` | 点击时翻转答案 |
+| `currentIndex` | 决定 `cards[currentIndex]`、进度、`n of total`、Prev/Next 是否 `disabled` |
+| `showAnswer` | 决定显示问题还是答案、按钮文案 Show/Hide |
 
-`goNext` 里面再去 `setCurrentIndex`——**点 → 函数 → set → 重画**，这就是闭环。
-
-### 5.9 对照本题：两行 state 各自管什么
-
-打开 [App.jsx](src/App.jsx)：
-
-```jsx
-const [currentIndex, setCurrentIndex] = useState(0);
-const [showAnswer, setShowAnswer] = useState(false);
-```
+#### （4）一次点击后的时间线（对照官方「触发 re-render」）
 
 ```text
-currentIndex 影响：
-  · cards[currentIndex] → 哪一题
-  · percent、灰条宽度、「n of total」
-  · Previous / Next 能不能点
-
-showAnswer 影响：
-  · 卡片里显示 question 还是 answer
-  · 中间按钮是 Show Answer 还是 Hide Answer
+点 Next
+  → goNext()
+  → setCurrentIndex(1)、setShowAnswer(false)
+  → React 安排重新渲染
+  → 再次执行 App()
+  → currentIndex 已是 1，showAnswer 已是 false
+  → 算出新的 card、percent
+  → return 的 JSX 变成「第 2 题的问题 + 约 40% 进度」
 ```
 
-### 5.10 迷你练习（脑子里走一遍）
+#### （5）脑子里走两步
 
-假设现在 `currentIndex === 0`，`showAnswer === false`。
+起始：`currentIndex === 0`，`showAnswer === false`。
 
-1. 点 **Show Answer** → `toggleAnswer` → `setShowAnswer(true)` → 卡片变答案，按钮变 Hide。  
-2. 再点 **Next** → `setCurrentIndex(1)` 且 `setShowAnswer(false)` → 第 2 题的**问题**，进度约 40%。  
-3. 若第 2 步忘了 `setShowAnswer(false)` → 会直接看到第 2 题的**答案**（坑，见 §10）。
+1. Show Answer → `setShowAnswer(true)` → 看到答案，按钮变 Hide。  
+2. Next → `setCurrentIndex(1)` + `setShowAnswer(false)` → 第 2 题**问题**，进度约 40%。  
 
 ---
 
@@ -551,11 +587,13 @@ mockup 要求：
 
 ### 关于 `useState`（请务必能答）
 
-1. 为什么 `let x = 0; x = 1` 改页面没用，而 `setX(1)` 有用？  
-2. `const [a, setA] = useState(0)` 里，`0`、`a`、`setA` 各是什么？  
-3. `onClick={goNext}` 和 `onClick={goNext()}` 差在哪？  
-4. 本题为什么要两个 `useState`，而不是一个？`percent` 为什么不用 `useState`？  
-5. 用自己的话讲一遍：点 Next 之后，从 `setCurrentIndex` 到屏幕变化，中间发生了什么？
+1. 官方签名 `const [state, setState] = useState(initialState)` 里三项各是什么？  
+2. `initialState` 会在第几次渲染时被用到？之后呢？  
+3. 为什么 `state = 1` 不行，必须 `setState(1)`？调用 set 后**同一函数里**立刻读 `state`，为什么常常还是旧值？  
+4. Hook 为什么不能写在 `if` 里面？  
+5. `onClick={goNext}` 和 `onClick={goNext()}` 差在哪？  
+6. 本题为什么要两个 `useState`？`percent` 为什么不用 `useState`？  
+7. 用自己的话讲：点 Next 后，从 `setCurrentIndex` 到屏幕变化发生了什么？
 
 ### 关于本题功能
 
