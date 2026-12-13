@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accordion</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Frequently Asked Questions</h1>
+      <p class="subtitle">Here are some of the frequently asked questions</p>
+
+      <div class="accordion">
+        <!-- 第 1 项：默认展开，后面 CSS/JS 会认 is-open -->
+        <div class="accordion-item is-open">
+          <button
+            type="button"
+            class="accordion-trigger"
+            id="trigger-1"
+            aria-expanded="true"
+            aria-controls="panel-1"
+          >
+            What is roadmap.sh?
+            <img
+              class="icon-down"
+              src="chevron-down.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+            <img
+              class="icon-up"
+              src="chevron-up.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </button>
+          <div
+            class="accordion-panel"
+            id="panel-1"
+            role="region"
+            aria-labelledby="trigger-1"
+          >
+            <p>
+              roadmap.sh is a community effort to create learning paths, guides,
+              project ideas and other similar content to help developers grow in
+              their careers.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button
+            type="button"
+            class="accordion-trigger"
+            id="trigger-2"
+            aria-expanded="false"
+            aria-controls="panel-2"
+          >
+            What are the plans for roadmap.sh?
+            <img
+              class="icon-down"
+              src="chevron-down.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+            <img
+              class="icon-up"
+              src="chevron-up.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </button>
+          <div
+            class="accordion-panel"
+            id="panel-2"
+            role="region"
+            aria-labelledby="trigger-2"
+          >
+            <p>
+              We plan to continue building more roadmaps, guides, and
+              interactive content so learners can pick a path and practice with
+              real projects.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button
+            type="button"
+            class="accordion-trigger"
+            id="trigger-3"
+            aria-expanded="false"
+            aria-controls="panel-3"
+          >
+            How is roadmap.sh built?
+            <img
+              class="icon-down"
+              src="chevron-down.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+            <img
+              class="icon-up"
+              src="chevron-up.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </button>
+          <div
+            class="accordion-panel"
+            id="panel-3"
+            role="region"
+            aria-labelledby="trigger-3"
+          >
+            <p>
+              The site is built and maintained by the community, with open
+              contributions for roadmaps, content, and improvements.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button
+            type="button"
+            class="accordion-trigger"
+            id="trigger-4"
+            aria-expanded="false"
+            aria-controls="panel-4"
+          >
+            Can I use roadmap.sh in my team?
+            <img
+              class="icon-down"
+              src="chevron-down.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+            <img
+              class="icon-up"
+              src="chevron-up.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </button>
+          <div
+            class="accordion-panel"
+            id="panel-4"
+            role="region"
+            aria-labelledby="trigger-4"
+          >
+            <p>
+              Yes. You can share roadmaps with your team and use them as a
+              shared learning guide for onboarding or skill growth.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button
+            type="button"
+            class="accordion-trigger"
+            id="trigger-5"
+            aria-expanded="false"
+            aria-controls="panel-5"
+          >
+            How can I create custom roadmaps?
+            <img
+              class="icon-down"
+              src="chevron-down.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+            <img
+              class="icon-up"
+              src="chevron-up.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </button>
+          <div
+            class="accordion-panel"
+            id="panel-5"
+            role="region"
+            aria-labelledby="trigger-5"
+          >
+            <p>
+              You can create and share custom roadmaps through the site’s editor
+              tools, then iterate on them with your team or the community.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button
+            type="button"
+            class="accordion-trigger"
+            id="trigger-6"
+            aria-expanded="false"
+            aria-controls="panel-6"
+          >
+            Is roadmap.sh really 7th most starred project on GitHub?
+            <img
+              class="icon-down"
+              src="chevron-down.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+            <img
+              class="icon-up"
+              src="chevron-up.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </button>
+          <div
+            class="accordion-panel"
+            id="panel-6"
+            role="region"
+            aria-labelledby="trigger-6"
+          >
+            <p>
+              Ranking changes over time. Check the GitHub repository stars for
+              the latest number — the project has been among the most starred
+              learning resources for developers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
