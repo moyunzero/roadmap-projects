@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trail Notes — Photo Showcase</title>
+  </head>
+  <body>
+    <header>
+      <p><a href="#">Trail Notes</a></p>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Weekend on the trail</h1>
+      <p>
+        A small set of photos from a weekend hike. Markup first: real
+        <code>alt</code> text, captions where they help, and one short clip.
+      </p>
+
+      <!-- Decorative rule: empty alt so screen readers skip it -->
+      <p>
+        <img
+          src="images/divider.svg"
+          alt=""
+          width="120"
+          height="24"
+        />
+      </p>
+
+      <h2>Stills</h2>
+
+      <figure>
+        <img
+          src="images/lake.jpg"
+          alt="Calm mountain lake reflecting snowy peaks under a clear sky"
+          width="640"
+          height="400"
+        />
+        <figcaption>Morning light on the alpine lake.</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="images/valley.jpg"
+          alt="Wide green valley with a winding river and distant ridges"
+          width="640"
+          height="400"
+        />
+        <figcaption>Looking down the valley after the climb.</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="images/forest.jpg"
+          alt="Dense forest path lined with tall conifer trees"
+          width="640"
+          height="400"
+        />
+        <figcaption>Shade on the lower trail.</figcaption>
+      </figure>
+
+      <p>
+        <img
+          src="images/path.jpg"
+          alt="Dirt hiking path cutting through dry grass toward rocky hills"
+          width="640"
+          height="400"
+        />
+      </p>
+
+      <p>
+        <img
+          src="images/coast.jpg"
+          alt="Rocky coastline with waves meeting cliffs under overcast light"
+          width="640"
+          height="400"
+        />
+      </p>
+
+      <p>
+        <img
+          src="images/dog.jpg"
+          alt="Brown dog resting on a wooden deck looking toward the camera"
+          width="640"
+          height="400"
+        />
+      </p>
+
+      <h2>Clip</h2>
+      <p>A short looping-friendly sample clip (CC0 demo footage).</p>
+      <video
+        controls
+        width="640"
+        height="360"
+        poster="media/poster.jpg"
+      >
+        <source src="media/clip.mp4" type="video/mp4" />
+        Your browser does not support the video element. You can
+        <a href="media/clip.mp4">download the MP4</a> instead.
+      </video>
+    </main>
+
+    <footer>
+      <p>© 2026 Trail Notes. Photos via Lorem Picsum; video sample from MDN.</p>
+    </footer>
+  </body>
+</html>
