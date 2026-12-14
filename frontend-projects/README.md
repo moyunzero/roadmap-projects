@@ -23,7 +23,7 @@
 - [x] **13** [Accordion](beginner/13-accordion/) · `JavaScript`
 - [x] **14** [Age Calculator](beginner/14-age-calculator/) · `JavaScript` · `npm` / Luxon
 - [x] **15** [Flash Cards](beginner/15-flash-cards/) · `JavaScript Frameworks` · React
-- [ ] **16** [Pricing Comparison Table](beginner/16-pricing-comparison-table/) · `HTML`
+- [x] **16** [Pricing Comparison Table](beginner/16-pricing-comparison-table/) · `HTML` · Tables / a11y
 - [ ] **17** [Blog Post Page](beginner/17-blog-post-page/) · `HTML`
 - [ ] **18** [Contact Form](beginner/18-contact-form/) · `HTML`
 - [ ] **19** [Photo Showcase](beginner/19-photo-showcase/) · `HTML`

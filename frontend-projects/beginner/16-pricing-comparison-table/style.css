@@ -1,0 +1,13 @@
+table {
+    border-collapse: collapse; /* 相邻边框合成一条线，像 mockup */
+  }
+  
+  th,
+  td {
+    border: 1px solid #000;
+    padding: 0.4rem 0.6rem;
+  }
+  
+  tfoot td {
+    background: #e8e8e8; /* 可选：贴 mockup 底行灰底 */
+  }
