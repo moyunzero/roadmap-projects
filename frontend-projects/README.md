@@ -25,7 +25,7 @@
 - [x] **15** [Flash Cards](beginner/15-flash-cards/) · `JavaScript Frameworks` · React
 - [x] **16** [Pricing Comparison Table](beginner/16-pricing-comparison-table/) · `HTML` · Tables / a11y
 - [x] **17** [Blog Post Page](beginner/17-blog-post-page/) · `HTML` · Semantic / text / a11y
-- [ ] **18** [Contact Form](beginner/18-contact-form/) · `HTML`
+- [x] **18** [Contact Form](beginner/18-contact-form/) · `HTML` · Forms / a11y
 - [ ] **19** [Photo Showcase](beginner/19-photo-showcase/) · `HTML`
 - [ ] **20** [Pricing Cards](beginner/20-pricing-cards/) · `CSS`
 
