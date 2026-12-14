@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Why Semantic HTML Matters — MyBlog</title>
+    <meta
+      name="description"
+      content="Why semantic HTML matters: clearer structure for readers, screen readers, and search engines, with benefits, examples, and a short code sample."
+    />
+  </head>
+  <body>
+    <header>
+      <p><a href="#">MyBlog</a></p>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <h1>Why Semantic HTML Matters</h1>
+        <p>
+          <time datetime="2026-05-20">May 20, 2026</time> by Alex Carter
+        </p>
+
+        <p>
+          Semantic HTML uses meaningful tags so browsers, assistive tech, and
+          search engines can understand your content — not just how it looks.
+        </p>
+
+        <h2>Benefits</h2>
+        <p>Using semantic HTML helps you:</p>
+        <ul>
+          <li>Build more accessible websites</li>
+          <li>Improve SEO and findability</li>
+          <li>Make CSS and JS easier to maintain</li>
+        </ul>
+
+        <h2>Examples</h2>
+        <p>
+          Tags carry <em>meaning</em>, and that
+          <em>meaning matters</em> when you mark up
+          <strong>important ideas</strong> for every reader.
+        </p>
+
+        <figure>
+          <img
+            src="mountains.svg"
+            width="320"
+            height="180"
+            alt="Line drawing of mountain peaks under a rising sun"
+          />
+          <figcaption>Mountains at sunrise.</figcaption>
+        </figure>
+
+        <blockquote>
+          <p>The best way to learn HTML is by writing it.</p>
+          <p>
+            — <cite>MDN Web Docs</cite>
+          </p>
+        </blockquote>
+
+        <h2>Code sample</h2>
+        <p>
+          Prefer elements like <code>&lt;code&gt;</code> and
+          <code>&lt;main&gt;</code> when they match what the content
+          <em>is</em>, not only how you want it to look.
+        </p>
+        <pre><code>&lt;p class="note"&gt;
+  Semantic HTML makes the web better for everyone.
+&lt;/p&gt;</code></pre>
+
+        <h2>Learn more</h2>
+        <p>
+          Read the
+          <a href="https://html.spec.whatwg.org/multipage/"
+            >HTML Living Standard</a
+          >
+          for the authoritative definition of these elements.
+        </p>
+      </article>
+    </main>
+
+    <footer>
+      <p>© 2026 MyBlog. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

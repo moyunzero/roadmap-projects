@@ -70,9 +70,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 14 · Age Calculator | [beginner/14-age-calculator](frontend-projects/beginner/14-age-calculator/) | <https://roadmap.sh/projects/age-calculator> |
 | 15 · Flash Cards | [beginner/15-flash-cards](frontend-projects/beginner/15-flash-cards/) | <https://roadmap.sh/projects/flash-cards> |
 | 16 · Pricing Comparison Table | [beginner/16-pricing-comparison-table](frontend-projects/beginner/16-pricing-comparison-table/) | <https://roadmap.sh/projects/pricing-comparison-table> |
+| 17 · Blog Post Page | [beginner/17-blog-post-page](frontend-projects/beginner/17-blog-post-page/) | <https://roadmap.sh/projects/blog-post-page> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 16 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 17 | 🚀 进行中 |
