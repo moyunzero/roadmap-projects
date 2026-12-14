@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 36rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.option-row {
+  margin: 0.5rem 0;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.option-btn:disabled {
+  cursor: default;
+  opacity: 0.95;
+}
+
+.option-btn:focus-visible {
+  outline: 3px solid #333;
+  outline-offset: 2px;
+}
+
+.option-btn.is-correct {
+  background: #c8f0c8;
+  border-color: #1a7f1a;
+}
+
+.option-btn.is-wrong {
+  background: #ffd0d0;
+  border-color: #b00020;
+}
+
+.question-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.next-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+}
+
+.final-score {
+  font-size: 1.25rem;
+}
+
+.results-list {
+  padding-left: 1.25rem;
+}
+
+.results-list li {
+  margin-bottom: 1rem;
+}
+
+.tag-ok {
+  color: #1a7f1a;
+  font-weight: 700;
+  margin-left: 0.35rem;
+}
+
+.tag-bad {
+  color: #b00020;
+  font-weight: 700;
+  margin-left: 0.35rem;
+}

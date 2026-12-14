@@ -74,9 +74,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 18 · Contact Form | [beginner/18-contact-form](frontend-projects/beginner/18-contact-form/) | <https://roadmap.sh/projects/contact-form> |
 | 19 · Photo Showcase | [beginner/19-photo-showcase](frontend-projects/beginner/19-photo-showcase/) | <https://roadmap.sh/projects/photo-showcase> |
 | 20 · Pricing Cards | [beginner/20-pricing-cards](frontend-projects/beginner/20-pricing-cards/) | <https://roadmap.sh/projects/pricing-cards> |
+| 21 · Quiz App | [intermediate/21-quiz-app](frontend-projects/intermediate/21-quiz-app/) | <https://roadmap.sh/projects/quiz-app> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 20 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 21 | 🚀 进行中 |

@@ -31,7 +31,7 @@
 
 ## Intermediate（9）
 
-- [ ] **21** [Quiz App](intermediate/21-quiz-app/) · `Frameworks`
+- [x] **21** [Quiz App](intermediate/21-quiz-app/) · `Frameworks` · Vue / state
 - [ ] **22** [Weather Web App](intermediate/22-weather-app/) · `API`
 - [ ] **23** [GitHub Random Repository](intermediate/23-github-random-repo/) · `API Integration`
 - [ ] **24** [Custom Dropdown](intermediate/24-custom-dropdown/) · `JavaScript`
