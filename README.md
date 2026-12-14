@@ -73,9 +73,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 17 · Blog Post Page | [beginner/17-blog-post-page](frontend-projects/beginner/17-blog-post-page/) | <https://roadmap.sh/projects/blog-post-page> |
 | 18 · Contact Form | [beginner/18-contact-form](frontend-projects/beginner/18-contact-form/) | <https://roadmap.sh/projects/contact-form> |
 | 19 · Photo Showcase | [beginner/19-photo-showcase](frontend-projects/beginner/19-photo-showcase/) | <https://roadmap.sh/projects/photo-showcase> |
+| 20 · Pricing Cards | [beginner/20-pricing-cards](frontend-projects/beginner/20-pricing-cards/) | <https://roadmap.sh/projects/pricing-cards> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 19 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 20 | 🚀 进行中 |

@@ -27,7 +27,7 @@
 - [x] **17** [Blog Post Page](beginner/17-blog-post-page/) · `HTML` · Semantic / text / a11y
 - [x] **18** [Contact Form](beginner/18-contact-form/) · `HTML` · Forms / a11y
 - [x] **19** [Photo Showcase](beginner/19-photo-showcase/) · `HTML` · Images / media / a11y
-- [ ] **20** [Pricing Cards](beginner/20-pricing-cards/) · `CSS`
+- [x] **20** [Pricing Cards](beginner/20-pricing-cards/) · `HTML` · CSS / Flexbox / hover
 
 ## Intermediate（9）
 

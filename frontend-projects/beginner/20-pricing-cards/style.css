@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #1a1a1a;
+  --muted: #555;
+  --line: #1a1a1a;
+  --card: #fff;
+  --page: #f4f4f4;
+  --btn-muted: #e8e8e8;
+  --accent: #e85d4c;
+  --accent-hover: #d14a3a;
+  --radius: 12px;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+  background-color: var(--page);
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.5rem;
+  padding: 2rem 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 100vh;
+  align-content: center;
+}
+
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 260px;
+  max-width: 320px;
+  background-color: var(--card);
+  padding: 1.75rem 1.5rem 1.5rem;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+}
+
+.plan-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.price {
+  margin-top: 0.35rem;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.price-unit {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.tagline {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-align: center;
+}
+
+.pricing-card hr {
+  margin: 1.1rem 0;
+  border: none;
+  border-top: 2px solid var(--line);
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  list-style: none;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.feature-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* ③ 按钮共用 + hover / focus（不只靠换色：加阴影） */
+.button {
+  display: block;
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.15s ease;
+}
+
+.button-muted {
+  background-color: var(--btn-muted);
+  color: var(--ink);
+}
+
+.button-muted:hover {
+  background-color: #dcdcdc;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+}
+
+.button-accent {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.button-accent:hover {
+  background-color: var(--accent-hover);
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18);
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.15);
+}
+
+/* ④ 推荐款 Pro */
+.is-featured {
+  border-width: 3px;
+  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.08);
+  transform: scale(1.03);
+  z-index: 1;
+}
+
+.is-featured .price {
+  color: var(--accent);
+}
+
+.badge {
+  position: absolute;
+  top: -0.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.25rem 0.75rem;
+  background-color: var(--accent);
+  color: #fff;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    min-height: auto;
+    padding-block: 3rem;
+  }
+
+  .pricing-card {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .is-featured {
+    transform: none;
+  }
+}
