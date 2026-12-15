@@ -32,7 +32,7 @@
 ## Intermediate（9）
 
 - [x] **21** [Quiz App](intermediate/21-quiz-app/) · `Frameworks` · Vue / state
-- [ ] **22** [Weather Web App](intermediate/22-weather-app/) · `API`
+- [x] **22** [Weather Web App](intermediate/22-weather-app/) · `API` · Vue / Open-Meteo
 - [ ] **23** [GitHub Random Repository](intermediate/23-github-random-repo/) · `API Integration`
 - [ ] **24** [Custom Dropdown](intermediate/24-custom-dropdown/) · `JavaScript`
 - [ ] **25** [Task Tracker](intermediate/25-task-tracker-js/) · `JavaScript`
