@@ -1,0 +1,177 @@
+:root {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --bg-elev: #161b22;
+  --border: #30363d;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #3fb950;
+  --accent-dim: #238636;
+  --danger: #f85149;
+  --danger-bg: #3d1418;
+  --radius: 12px;
+  --font: "IBM Plex Sans", "Segoe UI", "PingFang SC", sans-serif;
+  --mono: "IBM Plex Mono", "SF Mono", ui-monospace, monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font);
+  color: var(--text);
+  background:
+    radial-gradient(900px 420px at 10% -10%, #1a3d2a 0%, transparent 55%),
+    radial-gradient(700px 380px at 100% 0%, #1c2a3a 0%, transparent 50%),
+    var(--bg);
+}
+
+.app {
+  width: min(640px, 100%);
+  margin: 0 auto;
+  padding: 28px 16px 48px;
+}
+
+.app h1 {
+  font-family: var(--mono);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.language-choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.language-choice select,
+.language-choice button,
+.refresh-btn {
+  font: inherit;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+}
+
+.language-choice select {
+  flex: 1 1 200px;
+  min-width: 0;
+  background: var(--bg-elev);
+  color: var(--text);
+}
+
+.language-choice button,
+.refresh-btn {
+  cursor: pointer;
+  background: var(--accent-dim);
+  color: #fff;
+  border-color: transparent;
+  white-space: nowrap;
+}
+
+.language-choice button:disabled,
+.refresh-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.status-error {
+  color: var(--danger);
+  background: var(--danger-bg);
+  border: 1px solid rgba(248, 81, 73, 0.35);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+}
+
+.repo-info {
+  margin-top: 4px;
+}
+
+.repo-item {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 18px 18px;
+}
+
+.repo-name {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 1.15rem;
+  font-weight: 650;
+  color: var(--accent);
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.repo-name:hover {
+  text-decoration: underline;
+}
+
+.repo-description {
+  margin-top: 10px;
+  color: var(--muted);
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.repo-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.repo-details span {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 10px;
+}
+
+.refresh-btn {
+  margin-top: 4px;
+}
+
+@media (max-width: 375px) {
+  .app {
+    padding: 18px 12px 36px;
+  }
+
+  .language-choice select {
+    flex: 1 1 100%;
+  }
+}
