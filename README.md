@@ -77,9 +77,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 21 · Quiz App | [intermediate/21-quiz-app](frontend-projects/intermediate/21-quiz-app/) | <https://roadmap.sh/projects/quiz-app> |
 | 22 · Weather Web App | [intermediate/22-weather-app](frontend-projects/intermediate/22-weather-app/) | <https://roadmap.sh/projects/weather-app> |
 | 23 · GitHub Random Repository | [intermediate/23-github-random-repo](frontend-projects/intermediate/23-github-random-repo/) | <https://roadmap.sh/projects/github-random-repo> |
+| 24 · Custom Dropdown | [intermediate/24-custom-dropdown](frontend-projects/intermediate/24-custom-dropdown/) | <https://roadmap.sh/projects/custom-dropdown> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 23 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 24 | 🚀 进行中 |
