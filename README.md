@@ -80,9 +80,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 24 · Custom Dropdown | [intermediate/24-custom-dropdown](frontend-projects/intermediate/24-custom-dropdown/) | <https://roadmap.sh/projects/custom-dropdown> |
 | 25 · Task Tracker | [intermediate/25-task-tracker-js](frontend-projects/intermediate/25-task-tracker-js/) | <https://roadmap.sh/projects/task-tracker-js> |
 | 26 · Reddit Client | [intermediate/26-reddit-client](frontend-projects/intermediate/26-reddit-client/) | <https://roadmap.sh/projects/reddit-client> |
+| 27 · Temperature Converter | [intermediate/27-temperature-converter](frontend-projects/intermediate/27-temperature-converter/) | <https://roadmap.sh/projects/temperature-converter> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 26 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 27 | 🚀 进行中 |

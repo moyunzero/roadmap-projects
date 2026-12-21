@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Temperature Converter</h1>
+      <p class="lead">Enter the temperature, select units and submit</p>
+
+      <form class="converter-form" id="converter-form">
+        <label class="sr-only" for="temp-input">Temperature</label>
+        <input
+          id="temp-input"
+          name="temperature"
+          type="number"
+          step="any"
+          value="0.00"
+          inputmode="decimal"
+        />
+
+        <label class="sr-only" for="from-unit">From unit</label>
+        <select id="from-unit" name="from">
+          <option value="">From Unit</option>
+          <option value="fahrenheit">Fahrenheit</option>
+          <option value="celsius">Celsius</option>
+          <option value="kelvin">Kelvin</option>
+        </select>
+
+        <label class="sr-only" for="to-unit">To unit</label>
+        <select id="to-unit" name="to">
+          <option value="">To Unit</option>
+          <option value="fahrenheit">Fahrenheit</option>
+          <option value="celsius">Celsius</option>
+          <option value="kelvin">Kelvin</option>
+        </select>
+
+        <button type="submit" class="btn-convert" id="btn-convert" disabled>
+          Convert
+        </button>
+      </form>
+
+      <p class="result" id="result" hidden></p>
+    </main>
+  </body>
+</html>
