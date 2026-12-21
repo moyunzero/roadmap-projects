@@ -1,0 +1,130 @@
+* { box-sizing: border-box; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  background: #fafafa;
+  color: #111;
+}
+
+.app {
+  width: min(640px, 100%);
+  margin: 24px auto;
+  padding: 0 16px 32px;
+  border: 1px solid #111;
+  border-radius: 16px;
+  background: #fff;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 500;
+  margin: 28px 8px 16px;
+}
+
+.task-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 8px 8px 16px;
+  border: 1px solid #111;
+  border-radius: 12px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.task-form input::placeholder {
+  color: #c4c4c4;
+}
+
+.btn-add {
+  flex: 0 0 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #ececec;
+}
+
+.task-item input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: #333;
+  flex: 0 0 auto;
+}
+
+.task-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-item.is-completed .task-text {
+  color: #9a9a9a;
+  text-decoration: line-through;
+}
+
+.btn-delete {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.1rem;
+  line-height: 1;
+  padding: 4px;
+}
+
+.empty-hint {
+  margin: 20px 4px 0;
+  color: #888;
+}
+
+.empty-hint[hidden] {
+  display: none;
+}
+
+footer {
+  margin-top: 32px;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 375px) {
+  .app {
+    margin: 12px auto;
+    border-radius: 12px;
+  }
+}

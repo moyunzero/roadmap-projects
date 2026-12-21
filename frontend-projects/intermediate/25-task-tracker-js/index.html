@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Task Tracker</h1>
+    </header>
+
+    <main>
+      <form class="task-form" id="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input
+          type="text"
+          id="task-input"
+          name="task"
+          placeholder="Start writing and press enter to create task"
+          autocomplete="off"
+        />
+        <button type="submit" class="btn-add" aria-label="Add task">↵</button>
+      </form>
+
+      <ul class="task-list" id="task-list" aria-live="polite"></ul>
+      <p class="empty-hint" id="empty-hint">No tasks yet. Add one above.</p>
+    </main>
+
+    <footer>
+      <p>Copyright &copy; 2026 Task Tracker</p>
+    </footer>
+  </div>
+</body>
+</html>
