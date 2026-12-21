@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reddit Client</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Reddit Client</h1>
+    </header>
+
+    <div class="board" id="board">
+        <div class="add-col">
+          <button type="button" class="btn-add" id="btn-add" aria-label="Add subreddit">+</button>
+        </div>
+    </div>
+  </div>
+
+  <dialog class="add-dialog" id="add-dialog">
+    <form class="add-form" id="add-form">
+      <label for="subreddit-input">Enter the name of subreddit</label>
+      <input
+        id="subreddit-input"
+        name="subreddit"
+        type="text"
+        autocomplete="off"
+        placeholder="javascript"
+      />
+      <p class="add-error" id="add-error" hidden></p>
+      <button type="submit" class="btn-submit" id="btn-submit">Add Subreddit</button>
+    </form>
+  </dialog>
+</body>
+</html>

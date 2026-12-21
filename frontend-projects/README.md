@@ -36,7 +36,7 @@
 - [x] **23** [GitHub Random Repository](intermediate/23-github-random-repo/) · `API Integration` · Vue / GitHub Search
 - [x] **24** [Custom Dropdown](intermediate/24-custom-dropdown/) · `JavaScript` · 原生下拉
 - [x] **25** [Task Tracker](intermediate/25-task-tracker-js/) · `JavaScript` · 原生待办
-- [ ] **26** [Reddit Client](intermediate/26-reddit-client/) · `API Integration`
+- [x] **26** [Reddit Client](intermediate/26-reddit-client/) · `API Integration` · 原生多栏
 - [ ] **27** [Temperature Converter](intermediate/27-temperature-converter/) · `JavaScript`
 - [ ] **28** [Pomodoro Timer](intermediate/28-pomodoro-timer/) · `Frameworks`
 - [ ] **29** [Theme Switcher with CSS Variables](intermediate/29-theme-switcher/) · `CSS`
