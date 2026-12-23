@@ -38,7 +38,7 @@
 - [x] **25** [Task Tracker](intermediate/25-task-tracker-js/) · `JavaScript` · 原生待办
 - [x] **26** [Reddit Client](intermediate/26-reddit-client/) · `API Integration` · 原生多栏
 - [x] **27** [Temperature Converter](intermediate/27-temperature-converter/) · `JavaScript` · 原生换算
-- [ ] **28** [Pomodoro Timer](intermediate/28-pomodoro-timer/) · `Frameworks`
+- [x] **28** [Pomodoro Timer](intermediate/28-pomodoro-timer/) · `Frameworks` · React
 - [ ] **29** [Theme Switcher with CSS Variables](intermediate/29-theme-switcher/) · `CSS`
 
 ## Advanced（1）
