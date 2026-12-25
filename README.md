@@ -82,9 +82,10 @@ mkdir -p backend-projects/{beginner,intermediate,advanced}
 | 26 · Reddit Client | [intermediate/26-reddit-client](frontend-projects/intermediate/26-reddit-client/) | <https://roadmap.sh/projects/reddit-client> |
 | 27 · Temperature Converter | [intermediate/27-temperature-converter](frontend-projects/intermediate/27-temperature-converter/) | <https://roadmap.sh/projects/temperature-converter> |
 | 28 · Pomodoro Timer | [intermediate/28-pomodoro-timer](frontend-projects/intermediate/28-pomodoro-timer/) | <https://roadmap.sh/projects/pomodoro-timer> |
+| 29 · Theme Switcher | [intermediate/29-theme-switcher](frontend-projects/intermediate/29-theme-switcher/) | <https://roadmap.sh/projects/theme-switcher> |
 
 ## 进度
 
 | Track | 项目数 | 完成 | 状态 |
 | --- | --- | --- | --- |
-| [frontend-projects](frontend-projects/) | 30 | 28 | 🚀 进行中 |
+| [frontend-projects](frontend-projects/) | 30 | 29 | 🚀 进行中 |

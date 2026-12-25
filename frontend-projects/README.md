@@ -39,7 +39,7 @@
 - [x] **26** [Reddit Client](intermediate/26-reddit-client/) · `API Integration` · 原生多栏
 - [x] **27** [Temperature Converter](intermediate/27-temperature-converter/) · `JavaScript` · 原生换算
 - [x] **28** [Pomodoro Timer](intermediate/28-pomodoro-timer/) · `Frameworks` · React
-- [ ] **29** [Theme Switcher with CSS Variables](intermediate/29-theme-switcher/) · `CSS`
+- [x] **29** [Theme Switcher with CSS Variables](intermediate/29-theme-switcher/) · `CSS`
 
 ## Advanced（1）
 
